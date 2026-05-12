@@ -1,0 +1,10 @@
+py -3.10 -m venv venv
+venv\Scripts\activate
+
+
+
+
+cd D:\FlameGuard
+venv\Scripts\activate
+pip install ultralytics opencv-python pygame requests
+python test_video.py
