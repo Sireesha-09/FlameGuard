@@ -20,8 +20,8 @@ ALERT_COOLDOWN = 20
 TELEGRAM_ENABLED = True
 
 # 📱 Telegram (USE YOUR NEW TOKEN)
-BOT_TOKEN = "8645363664:AAEdxjts9omBXLyrPekjAxfPfdM14Tr44bk"
-CHAT_ID = "6269855599"
+BOT_TOKEN = ""
+CHAT_ID = ""
 
 # 📂 Folder
 os.makedirs("fire_evidence", exist_ok=True)
