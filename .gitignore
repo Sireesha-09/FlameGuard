@@ -1,5 +1,23 @@
+
+# Python virtual environments
 venv/
+.venv/
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Generated recordings and screenshots
 recordings/
 screenshots/
+
+# Generated fire detection evidence
+fire_evidence/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE files
+.vscode/
+
