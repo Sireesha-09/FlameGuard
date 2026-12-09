@@ -2,8 +2,8 @@ from detection.video_capture import start_video_stream
 import requests
 
 
-BOT_TOKEN = "8645363664:AAEdxjts9omBXLyrPekjAxfPfdM14Tr44bk"
-CHAT_ID = "6269855599"
+BOT_TOKEN = ""
+CHAT_ID = ""
 TELEGRAM_ENABLED = True
 
 
